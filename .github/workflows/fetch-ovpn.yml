@@ -1,0 +1,38 @@
+name: Fetch VPNGate OVPN
+
+on:
+  schedule:
+    - cron: '0 0 * * *'      # Tiap hari 00:00 UTC
+  workflow_dispatch:         # Bisa manual
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Fetch VPNGate JP OVPNs
+        run: python get_vpngate_ovpn.py
+        env:
+          OVPN_DIR: ovpn
+          OVPN_TOP_N: 3
+
+      - name: Commit OVPN files
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'chore: refresh VPNGate JP OVPN configs'
+          file_pattern: 'ovpn/*.ovpn'
+          commit_user_name: 'github-actions[bot]'
+          commit_user_email: 'github-actions[bot]@users.noreply.github.com'

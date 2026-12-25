@@ -1,0 +1,321 @@
+name: Update Abema Slot Bundles (JP VPN)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      force_vpn:
+        description: 'Paksa konek VPNGate JP meski precheck false'
+        required: false
+        default: 'false'
+        type: boolean
+      retry_errors:
+        description: 'Abaikan cooldown/quarantine dan coba ulang slot error'
+        required: false
+        default: 'false'
+        type: boolean
+      all_dates:
+        description: 'Ambil semua slot lintas hari termasuk masa depan'
+        required: false
+        default: 'false'
+        type: boolean
+      limit_slots:
+        description: 'Batas slot per run (kosongkan = default 50)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-slot-bundles
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          pip install requests
+          sudo apt-get update
+          sudo apt-get install -y openvpn curl iproute2
+
+      # =====================================================================
+      # PRE-CHECK: cek apakah ada slot yang perlu di-fetch via JP VPN
+      # =====================================================================
+      - name: Pre-check state & bundles
+        id: precheck
+        shell: bash
+        env:
+          FORCE_VPN: ${{ github.event.inputs.force_vpn || 'false' }}
+          RETRY_ERRORS: ${{ github.event.inputs.retry_errors || 'false' }}
+        run: |
+          set -u
+          python - <<'PY' > /tmp/precheck.out 2> /tmp/precheck.err
+          import json, os, time
+          from pathlib import Path
+
+          force_vpn = os.environ.get("FORCE_VPN", "false").lower() in ("1", "true", "yes")
+          retry_errors = os.environ.get("RETRY_ERRORS", "false").lower() in ("1", "true", "yes")
+          now_ts = int(time.time())
+
+          need_vpn = False
+          reasons = []
+
+          index_path = Path("bundles/_index.json")
+          state_path = Path("slot_state.json")
+
+          if not index_path.exists():
+              need_vpn = True
+              reasons.append("no_bundles_index")
+
+          if not state_path.exists():
+              need_vpn = True
+              reasons.append("no_state_file")
+          else:
+              try:
+                  st = json.loads(state_path.read_text(encoding="utf-8"))
+                  prog = st.get("progress") or {}
+                  remaining = int(prog.get("remaining_slots") or 0)
+                  if remaining > 0:
+                      need_vpn = True
+                      reasons.append(f"remaining={remaining}")
+
+                  retry_map = st.get("_retry_state") or {}
+                  ready_retry = 0
+                  for _, item in retry_map.items():
+                      if not isinstance(item, dict):
+                          continue
+                      if retry_errors:
+                          ready_retry += 1
+                      elif not item.get("quarantined") and int(item.get("next_retry_ts") or 0) <= now_ts:
+                          ready_retry += 1
+                  if ready_retry > 0:
+                      need_vpn = True
+                      reasons.append(f"retry_ready={ready_retry}")
+
+                  if not reasons:
+                      reasons.append("nothing_eligible")
+              except Exception as e:
+                  need_vpn = True
+                  reasons.append(f"state_error:{type(e).__name__}")
+
+          if force_vpn:
+              need_vpn = True
+              reasons.append("force_vpn")
+
+          print(f"need_vpn={'true' if need_vpn else 'false'}")
+          print(f"reason={' '.join(reasons)}")
+          PY
+          cat /tmp/precheck.out >> "$GITHUB_OUTPUT"
+          echo "[precheck] OUTPUT:"
+          cat /tmp/precheck.out
+          echo "[precheck] STDERR:"
+          cat /tmp/precheck.err || true
+
+      # =====================================================================
+      # VPN CONNECT (VPNGate JP)
+      # =====================================================================
+      - name: Connect to a JP VPNGate server
+        if: steps.precheck.outputs.need_vpn == 'true'
+        shell: bash
+        run: |
+          set -u
+
+          patch_ovpn() {
+            local f="$1"
+            grep -q '^data-ciphers' "$f" || \
+              echo 'data-ciphers AES-256-GCM:AES-128-GCM:AES-128-CBC' >> "$f"
+            grep -q '^cipher ' "$f" || \
+              echo 'cipher AES-128-CBC' >> "$f"
+            grep -q 'pull-filter ignore "route-ipv6"' "$f" || \
+              echo 'pull-filter ignore "route-ipv6"' >> "$f"
+            grep -q 'pull-filter ignore "ifconfig-ipv6"' "$f" || \
+              echo 'pull-filter ignore "ifconfig-ipv6"' >> "$f"
+          }
+
+          patch_all() {
+            shopt -s nullglob
+            for f in ovpn/*.ovpn; do patch_ovpn "$f"; done
+            shopt -u nullglob
+          }
+
+          get_country() {
+            local c
+            c=$(curl -s -m 10 https://ifconfig.co/country-iso 2>/dev/null | tr -d '[:space:]')
+            if [ -z "$c" ] || [ ${#c} -ne 2 ]; then
+              c=$(curl -s -m 10 https://ipapi.co/country/ 2>/dev/null | tr -d '[:space:]')
+            fi
+            echo "$c"
+          }
+
+          wait_vpn_ready() {
+            local log="$1" timeout=20
+            for _ in $(seq 1 "$timeout"); do
+              if grep -q 'Initialization Sequence Completed' "$log" 2>/dev/null; then
+                return 0
+              fi
+              if grep -qE 'AUTH_FAILED|TLS Error|Cannot resolve|Connection refused' "$log" 2>/dev/null; then
+                echo "OpenVPN error: $(grep -E 'AUTH_FAILED|TLS Error|Cannot resolve|Connection refused' "$log" | tail -1)"
+                return 1
+              fi
+              sleep 1
+            done
+            echo "Timeout (${timeout}s) menunggu OpenVPN connected."
+            return 1
+          }
+
+          try_connect() {
+            local ovpn="$1"
+            echo ""
+            echo "=== Mencoba $ovpn ==="
+            sudo pkill -x openvpn 2>/dev/null || true
+            sudo ip link delete tun0 2>/dev/null || true
+            sleep 1
+
+            local log="/tmp/openvpn.log"
+            : > "$log"
+
+            sudo openvpn --config "$ovpn" \
+              --daemon \
+              --log "$log" \
+              --writepid /tmp/openvpn.pid \
+              --connect-retry 1 2 \
+              --connect-timeout 5 \
+              --hand-window 10 \
+              --ping 2 \
+              --ping-restart 10 < /dev/null &> /dev/null || true
+
+            if ! wait_vpn_ready "$log"; then
+              tail -n 15 "$log" || true
+              return 1
+            fi
+
+            if ! ip -4 addr show tun0 2>/dev/null | grep -q 'inet '; then
+              echo "tun0 tidak punya IPv4."
+              tail -n 15 "$log" || true
+              return 1
+            fi
+
+            local country
+            country=$(get_country)
+            echo "IP country: '${country:-unknown}'"
+            if [ "$country" = "JP" ]; then
+              echo "✓ Terhubung ke Jepang via $ovpn"
+              return 0
+            fi
+            echo "✗ Bukan Jepang (${country:-unknown})"
+            return 1
+          }
+
+          connected=0
+          patch_all
+
+          shopt -s nullglob
+          for ovpn in ovpn/*.ovpn; do
+            if try_connect "$ovpn"; then connected=1; break; fi
+          done
+          shopt -u nullglob
+
+          if [ "$connected" = "0" ]; then
+            echo ""
+            echo "OVPN tersimpan gagal. Ambil fresh via get_vpngate_ovpn.py..."
+            python get_vpngate_ovpn.py || true
+            patch_all
+            shopt -s nullglob
+            for ovpn in ovpn/*.ovpn; do
+              if try_connect "$ovpn"; then connected=1; break; fi
+            done
+            shopt -u nullglob
+          fi
+
+          if [ "$connected" = "0" ]; then
+            echo "✗ Semua percobaan VPNGate JP gagal."
+            tail -n 30 /tmp/openvpn.log || true
+            exit 1
+          fi
+
+      - name: Verify JP Abema reachability
+        if: steps.precheck.outputs.need_vpn == 'true'
+        run: |
+          code=$(curl -s -m 10 -o /dev/null -w "%{http_code}" \
+            "https://api.p-c3-e.abema-tv.com/v1/channels")
+          echo "Abema API HTTP status: $code"
+          if [ "$code" != "200" ]; then
+            echo "✗ Abema API tidak bisa diakses (HTTP $code)."
+            exit 1
+          fi
+
+      # =====================================================================
+      # RUN EXTRACTOR (v6 per-channel dir + split state)
+      # =====================================================================
+      - name: Run abema_slot_extractor
+        shell: bash
+        env:
+          RETRY_ERRORS: ${{ github.event.inputs.retry_errors || 'false' }}
+          ALL_DATES: ${{ github.event.inputs.all_dates || 'false' }}
+          LIMIT_SLOTS_INPUT: ${{ github.event.inputs.limit_slots || '' }}
+          ABEMA_BEARER_TOKEN: ${{ secrets.ABEMA_BEARER_TOKEN || '' }}
+        run: |
+          set -u
+          ARGS=(
+            --out-dir bundles
+            --state-file slot_state.json
+            --workers 8
+            --checkpoint-every 10
+            --end-grace-sec 60
+          )
+
+          if [ -n "$LIMIT_SLOTS_INPUT" ]; then
+            ARGS+=(--limit-slots "$LIMIT_SLOTS_INPUT")
+          else
+            ARGS+=(--limit-slots 50)
+          fi
+
+          if [ "$RETRY_ERRORS" = "true" ]; then
+            ARGS+=(--retry-errors)
+          fi
+
+          if [ "$ALL_DATES" = "true" ]; then
+            ARGS+=(--all-dates)
+          fi
+
+          echo ">>> python abema_slot_extractor.py ${ARGS[*]}"
+          python abema_slot_extractor.py "${ARGS[@]}"
+
+      # =====================================================================
+      # CLEANUP VPN
+      # =====================================================================
+      - name: Kill OpenVPN daemon
+        if: always() && steps.precheck.outputs.need_vpn == 'true'
+        run: |
+          sudo pkill -x openvpn || true
+          sudo pkill -f "openvpn --config" || true
+
+      # =====================================================================
+      # COMMIT BUNDLES & STATE
+      # =====================================================================
+      - name: Commit bundles and state
+        if: always()
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'chore: update abema slot bundles [vpn=${{ steps.precheck.outputs.need_vpn }}]'
+          file_pattern: 'bundles/*.json slot_state.json ovpn/*.ovpn'
+          commit_user_name: 'github-actions[bot]'
+          commit_user_email: 'github-actions[bot]@users.noreply.github.com'
+          skip_dirty_check: false
