@@ -1,0 +1,18 @@
+# ============================================================
+# HTTP client — dipakai generate_abema_m3u.py + get_vpngate_ovpn.py
+# ============================================================
+requests>=2.31.0
+
+# ============================================================
+# Decoding KID/key Base58
+# (Error sebelumnya: ModuleNotFoundError: No module named 'base58')
+# ============================================================
+base58>=2.1.1
+
+# ============================================================
+# Kriptografi untuk decrypt license Abema DRM
+# (Error di screenshot: ModuleNotFoundError: No module named 'Crypto')
+# pycryptodome menyediakan modul `Crypto.Cipher.AES`
+# ============================================================
+pycryptodome>=3.20
+.0
