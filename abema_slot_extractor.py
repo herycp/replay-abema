@@ -32,9 +32,9 @@ import requests
 
 try:
     from decryption import decrypt_key, guest_web
-except ImportError:
-    decrypt_key = None
-    guest_web = None
+except ImportError as e:
+    print(f"[fatal] Gagal import 'decryption': {e}", file=sys.stderr)
+    sys.exit(1)
 
 # --- LOGGING ---
 LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO").upper()
