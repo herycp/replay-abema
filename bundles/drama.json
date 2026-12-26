@@ -1,8 +1,8 @@
 {
   "channel_id": "drama",
-  "updated_at_utc": "2026-12-26T03:01:02.582614+00:00",
-  "total_slots": 75,
-  "total_keys": 167,
+  "updated_at_utc": "2026-12-26T03:14:48.650992+00:00",
+  "total_slots": 77,
+  "total_keys": 172,
   "slots": {
     "8fwPtxu6ezkPrf": {
       "slot_id": "8fwPtxu6ezkPrf",
@@ -486,6 +486,27 @@
         }
       ]
     },
+    "8fwQdQbnKW7JBR": {
+      "slot_id": "8fwQdQbnKW7JBR",
+      "keys": [
+        {
+          "kid": "phJZ0pDMSYumJgG82Kt9TQ",
+          "k": "Iz67Qmg_SNCaT4tdTXeT-Q"
+        },
+        {
+          "kid": "SnxS0qEmSlCt8QF9fBvvBA",
+          "k": "rdfW1RCAR5u4tSAkYEMuVg"
+        },
+        {
+          "kid": "HgDJOtCVSVGpU9SUtoqAtQ",
+          "k": "WQgBSZt1SfWR45_YeR-v1A"
+        },
+        {
+          "kid": "5kiSI7sCRE2jhDBVw5Zskw",
+          "k": "nTZIjkR5TTmi1XJikv7x9Q"
+        }
+      ]
+    },
     "8fwQdiB8QAe8sy": {
       "slot_id": "8fwQdiB8QAe8sy",
       "keys": [
@@ -686,6 +707,15 @@
         {
           "kid": "ZcENi88wQ4GKlfgzw4IXSw",
           "k": "Q8iqJrXDTde9FM0LVZ6ngw"
+        }
+      ]
+    },
+    "8fwRHuhzawUQ2K": {
+      "slot_id": "8fwRHuhzawUQ2K",
+      "keys": [
+        {
+          "kid": "0wMFHD2aS1usHK-gNROMKg",
+          "k": "DqjGP6MVSp2RRuxCdAtBgQ"
         }
       ]
     },
