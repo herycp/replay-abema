@@ -1,9 +1,18 @@
 {
   "channel_id": "k-world",
-  "updated_at_utc": "2026-12-26T03:14:48.650992+00:00",
-  "total_slots": 110,
-  "total_keys": 139,
+  "updated_at_utc": "2026-12-26T04:01:00.273563+00:00",
+  "total_slots": 112,
+  "total_keys": 141,
   "slots": {
+    "8g5WywCCG2Jzoy": {
+      "slot_id": "8g5WywCCG2Jzoy",
+      "keys": [
+        {
+          "kid": "DyTOaXvGRZyIFFaVo2TWhA",
+          "k": "bREUiuF9Rx64W1Fxp0fvnA"
+        }
+      ]
+    },
     "8xENeLiinw3HF5": {
       "slot_id": "8xENeLiinw3HF5",
       "keys": [
@@ -679,6 +688,15 @@
         {
           "kid": "7ogN7DEpR0SrZI2CDM9tMA",
           "k": "GeHPFhH8R9SrE6iKkPASKQ"
+        }
+      ]
+    },
+    "A5XfmjDM8EfTn7": {
+      "slot_id": "A5XfmjDM8EfTn7",
+      "keys": [
+        {
+          "kid": "qkIeiBwCQqq4i2qp7tgIAw",
+          "k": "-rH9rjhMQDG6HddZ88hAew"
         }
       ]
     },
