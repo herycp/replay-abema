@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-26T10:28:27.094058+00:00",
+  "updated_at_utc": "2026-12-26T10:31:19.900730+00:00",
   "cutoff_date": "2026-12-26",
   "cutoff_timezone": "Asia/Tokyo",
-  "cursor": 3713,
+  "cursor": 3820,
   "progress": {
     "eligible_slots": 3941,
-    "done_slots": 2220,
-    "not_ended_slots": 165,
+    "done_slots": 2221,
+    "not_ended_slots": 164,
     "quarantined_slots": 1286,
-    "cooldown_slots": 270,
+    "cooldown_slots": 265,
     "remaining_slots": 270,
-    "processed_in_this_run": 8,
+    "processed_in_this_run": 3,
     "partial": false,
-    "last_run_at_utc": "2026-12-26T10:28:27.094058+00:00"
+    "last_run_at_utc": "2026-12-26T10:31:19.900730+00:00"
   },
   "_retry_state": {
     "9HhvG1VU1Ajxwh": {
@@ -14089,18 +14089,18 @@
     },
     "AFJf2WnKyKwqWX": {
       "channel_id": "abema-special",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/AFJf2WnKyKwqWX/manifest.mpd']",
-      "last_try_ts": 1798277455,
-      "next_retry_ts": 1798281055,
+      "last_try_ts": 1798281073,
+      "next_retry_ts": 1798288273,
       "quarantined": false
     },
     "9xmeirEa9w71Xd": {
       "channel_id": "k-world",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798277455,
-      "next_retry_ts": 1798281055,
+      "last_try_ts": 1798281079,
+      "next_retry_ts": 1798288279,
       "quarantined": false
     },
     "9QBhHRzfs2YYGP": {
@@ -14194,65 +14194,24 @@
   },
   "_errors": [
     {
-      "slot_id": "8cook86XbXitQP",
-      "channel_id": "world-sports",
-      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/8cook86XbXitQP/manifest.mpd']",
-      "attempts": 1,
-      "quarantined": false,
-      "next_retry_ts": 1798284505,
-      "kids": [],
-      "keys_extracted": 0
-    },
-    {
-      "slot_id": "9B9iJrbGfiVMSP",
-      "channel_id": "sponge-bob",
-      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/9B9iJrbGfiVMSP/manifest.mpd']",
-      "attempts": 5,
-      "quarantined": true,
-      "next_retry_ts": 0,
-      "kids": [],
-      "keys_extracted": 0
-    },
-    {
-      "slot_id": "9QBhHjtfSzcFdy",
-      "channel_id": "abema-special",
-      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/9QBhHjtfSzcFdy/manifest.mpd']",
-      "attempts": 1,
-      "quarantined": false,
-      "next_retry_ts": 1798284506,
-      "kids": [],
-      "keys_extracted": 0
-    },
-    {
-      "slot_id": "9xmfMqDkkqMkdD",
-      "channel_id": "njpw",
-      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/9xmfMqDkkqMkdD/manifest.mpd']",
-      "attempts": 5,
-      "quarantined": true,
-      "next_retry_ts": 0,
-      "kids": [],
-      "keys_extracted": 0
-    },
-    {
-      "slot_id": "A5XfpTU2Sz8Yoq",
-      "channel_id": "mahjong",
+      "slot_id": "9xmeirEa9w71Xd",
+      "channel_id": "k-world",
       "error": "kids extracted but no keys returned (see logs)",
-      "attempts": 5,
-      "quarantined": true,
-      "next_retry_ts": 0,
+      "attempts": 2,
+      "quarantined": false,
+      "next_retry_ts": 1798288279,
       "kids": [
-        "3_SksthFR7WS6x6vwNYt-g",
-        "e_7tM-C9R0O3-i2IYxU4pg"
+        "vgnOwky3R9mfKs90LcQ_Nw"
       ],
       "keys_extracted": 0
     },
     {
-      "slot_id": "AFJf3Rv6kVRgwh",
-      "channel_id": "noah",
-      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/AFJf3Rv6kVRgwh/manifest.mpd']",
+      "slot_id": "AFJf2WnKyKwqWX",
+      "channel_id": "abema-special",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/AFJf2WnKyKwqWX/manifest.mpd']",
       "attempts": 2,
       "quarantined": false,
-      "next_retry_ts": 1798288105,
+      "next_retry_ts": 1798288273,
       "kids": [],
       "keys_extracted": 0
     }
