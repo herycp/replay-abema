@@ -1,8 +1,8 @@
 {
   "channel_id": "abema-special",
-  "updated_at_utc": "2026-12-26T04:01:00.273563+00:00",
-  "total_slots": 56,
-  "total_keys": 91,
+  "updated_at_utc": "2026-12-26T04:32:01.663475+00:00",
+  "total_slots": 57,
+  "total_keys": 93,
   "slots": {
     "8conMUs3opfc5D": {
       "slot_id": "8conMUs3opfc5D",
@@ -236,6 +236,19 @@
         {
           "kid": "6lhE0GH_R8OQ5vm4nt-wMQ",
           "k": "VwvPMkJ9QQSb8n2gTjN6SQ"
+        }
+      ]
+    },
+    "9QBhGDRzsk1txo": {
+      "slot_id": "9QBhGDRzsk1txo",
+      "keys": [
+        {
+          "kid": "_R3K2bQ3QpmHPlnFbv_EfA",
+          "k": "hKuywJjURrSLw_e8TWDutA"
+        },
+        {
+          "kid": "SuUc7Q4sQVm1ppwhcewRRQ",
+          "k": "XyM5F9zNSI-Lp29V80ZKMw"
         }
       ]
     },
