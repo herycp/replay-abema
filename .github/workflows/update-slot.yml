@@ -21,7 +21,7 @@ on:
         default: 'false'
         type: boolean
       limit_slots:
-        description: 'Batas slot per run (kosongkan = default 50)'
+        description: 'Batas slot per run (kosongkan = default 500)'
         required: false
         default: ''
         type: string
@@ -284,7 +284,7 @@ jobs:
           if [ -n "$LIMIT_SLOTS_INPUT" ]; then
             ARGS+=(--limit-slots "$LIMIT_SLOTS_INPUT")
           else
-            ARGS+=(--limit-slots 50)
+            ARGS+=(--limit-slots 500)
           fi
 
           if [ "$RETRY_ERRORS" = "true" ]; then
