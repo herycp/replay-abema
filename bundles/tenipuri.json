@@ -1,8 +1,8 @@
 {
   "channel_id": "tenipuri",
-  "updated_at_utc": "2026-12-26T20:01:37.447773+00:00",
-  "total_slots": 15,
-  "total_keys": 177,
+  "updated_at_utc": "2026-12-26T20:31:19.060977+00:00",
+  "total_slots": 16,
+  "total_keys": 181,
   "slots": {
     "9QBhEzhiYtaTsD": {
       "slot_id": "9QBhEzhiYtaTsD",
@@ -642,6 +642,27 @@
         {
           "kid": "NwI5fG-NTPeiOLVnJbkkag",
           "k": "rUZQ8bFeQNmHKntAhUmUCQ"
+        }
+      ]
+    },
+    "AFJf3jRbnG9EwZ": {
+      "slot_id": "AFJf3jRbnG9EwZ",
+      "keys": [
+        {
+          "kid": "vtGGoRiVTaWlf55lehgAbw",
+          "k": "PHMw_H3bRu-jB6aFj-irLA"
+        },
+        {
+          "kid": "1yiM4xQfTW2O8hc_M7q2nw",
+          "k": "4wQ_ItlTSw6mt_Tb347iNg"
+        },
+        {
+          "kid": "KJkgwW55TreFky8bPDvnqQ",
+          "k": "Qb0yWxzyS9iX5zbCJ2QOGw"
+        },
+        {
+          "kid": "QkZKrPyXTDOf_6DHkZiUyw",
+          "k": "S8NROLN-QPqBPOK6-JnjCw"
         }
       ]
     },
