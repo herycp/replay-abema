@@ -1,8 +1,8 @@
 {
   "channel_id": "conan",
-  "updated_at_utc": "2026-12-26T11:02:03.727479+00:00",
-  "total_slots": 39,
-  "total_keys": 295,
+  "updated_at_utc": "2026-12-26T11:32:00.964140+00:00",
+  "total_slots": 40,
+  "total_keys": 297,
   "slots": {
     "91MzBWZsRxUgBR": {
       "slot_id": "91MzBWZsRxUgBR",
@@ -436,6 +436,19 @@
         {
           "kid": "aTbD8zDcTpqJIR1lFjU14A",
           "k": "uQwPnd0rRliRqaQiEIYTKg"
+        }
+      ]
+    },
+    "91MzsqB9URVmPM": {
+      "slot_id": "91MzsqB9URVmPM",
+      "keys": [
+        {
+          "kid": "S36F453gTCCgWf9zO6BNbw",
+          "k": "NJZ2ZtcrRKSWvHdF_7L5Og"
+        },
+        {
+          "kid": "E9W-akJjT8-AXSQSppRreQ",
+          "k": "imXGWpxmThCFSnBjCSWUsw"
         }
       ]
     },
