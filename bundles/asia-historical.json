@@ -1,8 +1,8 @@
 {
   "channel_id": "asia-historical",
-  "updated_at_utc": "2026-12-26T06:32:10.702104+00:00",
-  "total_slots": 80,
-  "total_keys": 174,
+  "updated_at_utc": "2026-12-26T07:01:52.962864+00:00",
+  "total_slots": 81,
+  "total_keys": 180,
   "slots": {
     "8fry13MHiNAQQw": {
       "slot_id": "8fry13MHiNAQQw",
@@ -862,6 +862,35 @@
         {
           "kid": "PfKuWcUBTyufp4FlbhcxCQ",
           "k": "J_EmOuvmTTW2vXN5ruDRRQ"
+        }
+      ]
+    },
+    "9HhvsBGKofX8dD": {
+      "slot_id": "9HhvsBGKofX8dD",
+      "keys": [
+        {
+          "kid": "kN-yFIE8QC2pVLZxNRZCzQ",
+          "k": "B799pruBQSG-3FFCuYFFaw"
+        },
+        {
+          "kid": "Zl88LlAbSh-lCumpybOUog",
+          "k": "PLH-NAADQSCDv48M2efHDw"
+        },
+        {
+          "kid": "cnF2mya0T7yZ5QxZGJLfig",
+          "k": "XsstO_5AQLSXdSTepC06YQ"
+        },
+        {
+          "kid": "JNyNtoVvSv6rS2dSh7wGeA",
+          "k": "cS8oBBHkSt-EcpEvhDvvCA"
+        },
+        {
+          "kid": "vyTHtA9TSuOcUnoOHvjPOQ",
+          "k": "ozT7jVyDSie2N4yv8L2aBw"
+        },
+        {
+          "kid": "x83xJherQFetU1fhEI_2tA",
+          "k": "ps_DkuUaSc6ckcs5A80EEw"
         }
       ]
     },
