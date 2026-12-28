@@ -1,8 +1,8 @@
 {
   "channel_id": "monogatari",
-  "updated_at_utc": "2026-12-28T00:01:07.068405+00:00",
-  "total_slots": 12,
-  "total_keys": 148,
+  "updated_at_utc": "2026-12-28T00:31:34.187414+00:00",
+  "total_slots": 13,
+  "total_keys": 152,
   "slots": {
     "9QBhFutbPgwREF": {
       "slot_id": "9QBhFutbPgwREF",
@@ -380,6 +380,27 @@
         {
           "kid": "S8CJyzliRBW-QbB4GtHyCA",
           "k": "DhTcArK4TBq2wTla4v7EEw"
+        }
+      ]
+    },
+    "AFJf3jDhmPcybM": {
+      "slot_id": "AFJf3jDhmPcybM",
+      "keys": [
+        {
+          "kid": "kl1lM4AJRxmN5HA5VxWTdw",
+          "k": "gtymfuQfSP-9QX-qF7HvAw"
+        },
+        {
+          "kid": "UW7-diQtRRqZvWGz9gkZDQ",
+          "k": "wh1Oc8m8RN-2jXHE4nCtFA"
+        },
+        {
+          "kid": "vwGUjfqqRKObYt9Zar3kfg",
+          "k": "sHCoSDAPTB67JLwB7zrjJA"
+        },
+        {
+          "kid": "U4kjG1x4QeabyQARkPANug",
+          "k": "mNRmCHhMSbiaeRQ4o6b3Rg"
         }
       ]
     },
