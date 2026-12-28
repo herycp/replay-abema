@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-28T21:30:56.710072+00:00",
+  "updated_at_utc": "2026-12-28T22:01:43.442804+00:00",
   "cutoff_date": "2026-12-29",
   "cutoff_timezone": "Asia/Tokyo",
-  "cursor": 3583,
+  "cursor": 3575,
   "progress": {
     "eligible_slots": 3992,
-    "done_slots": 2194,
-    "not_ended_slots": 447,
-    "quarantined_slots": 1227,
-    "cooldown_slots": 124,
-    "remaining_slots": 124,
-    "processed_in_this_run": 1,
+    "done_slots": 2204,
+    "not_ended_slots": 429,
+    "quarantined_slots": 1231,
+    "cooldown_slots": 123,
+    "remaining_slots": 128,
+    "processed_in_this_run": 30,
     "partial": false,
-    "last_run_at_utc": "2026-12-28T21:30:56.710072+00:00"
+    "last_run_at_utc": "2026-12-28T22:01:43.442804+00:00"
   },
   "_retry_state": {
     "9HhvG1VU1Ajxwh": {
@@ -17369,35 +17369,35 @@
     },
     "9QBhv7875axyzF": {
       "channel_id": "mahjong",
-      "attempts": 4,
+      "attempts": 5,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798466488,
-      "next_retry_ts": 1798495288,
-      "quarantined": false
+      "last_try_ts": 1798495298,
+      "next_retry_ts": 0,
+      "quarantined": true
     },
     "DGzxoy4gtQEBm9": {
       "channel_id": "commercial",
-      "attempts": 4,
+      "attempts": 5,
       "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/DGzxoy4gtQEBm9/manifest.mpd']",
-      "last_try_ts": 1798466479,
-      "next_retry_ts": 1798495279,
-      "quarantined": false
+      "last_try_ts": 1798495298,
+      "next_retry_ts": 0,
+      "quarantined": true
     },
     "9xmfRnBWCLxb6o": {
       "channel_id": "rizin",
-      "attempts": 4,
+      "attempts": 5,
       "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/9xmfRnBWCLxb6o/manifest.mpd']",
-      "last_try_ts": 1798466483,
-      "next_retry_ts": 1798495283,
-      "quarantined": false
+      "last_try_ts": 1798495298,
+      "next_retry_ts": 0,
+      "quarantined": true
     },
     "DjHS2xFmnR1w4T": {
       "channel_id": "fishing",
-      "attempts": 4,
+      "attempts": 5,
       "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/DjHS2xFmnR1w4T/manifest.mpd']",
-      "last_try_ts": 1798466484,
-      "next_retry_ts": 1798495284,
-      "quarantined": false
+      "last_try_ts": 1798495298,
+      "next_retry_ts": 0,
+      "quarantined": true
     },
     "9xmekNDLr177yh": {
       "channel_id": "boatrace",
@@ -18225,42 +18225,42 @@
     },
     "9xmfQGPuk1Avhu": {
       "channel_id": "abema-anime",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798486278,
-      "next_retry_ts": 1798493478,
+      "last_try_ts": 1798495300,
+      "next_retry_ts": 1798509700,
       "quarantined": false
     },
     "9xmemGYbWDkEGo": {
       "channel_id": "abema-special",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798486279,
-      "next_retry_ts": 1798493479,
+      "last_try_ts": 1798495299,
+      "next_retry_ts": 1798509699,
       "quarantined": false
     },
     "9xmejmHhUZops1": {
       "channel_id": "abema-anime",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798488071,
-      "next_retry_ts": 1798495271,
+      "last_try_ts": 1798495300,
+      "next_retry_ts": 1798509700,
       "quarantined": false
     },
     "9xmemaf8tkCpV5": {
       "channel_id": "rizin",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/9xmemaf8tkCpV5/manifest.mpd']",
-      "last_try_ts": 1798488071,
-      "next_retry_ts": 1798495271,
+      "last_try_ts": 1798495298,
+      "next_retry_ts": 1798509698,
       "quarantined": false
     },
     "9QBhFc1tp9bt9M": {
       "channel_id": "mahjong",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798488070,
-      "next_retry_ts": 1798495270,
+      "last_try_ts": 1798495298,
+      "next_retry_ts": 1798509698,
       "quarantined": false
     },
     "AFJf1ursZixBsV": {
@@ -18401,26 +18401,26 @@
     },
     "9xmejSu5z7WaNK": {
       "channel_id": "special-plus",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798489909,
-      "next_retry_ts": 1798493509,
+      "last_try_ts": 1798495300,
+      "next_retry_ts": 1798502500,
       "quarantined": false
     },
     "9xmehwMZvPzkCF": {
       "channel_id": "fighting-sports",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798489911,
-      "next_retry_ts": 1798493511,
+      "last_try_ts": 1798495303,
+      "next_retry_ts": 1798502503,
       "quarantined": false
     },
     "9xmfSPMC82BFZ9": {
       "channel_id": "rizin",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/9xmfSPMC82BFZ9/manifest.mpd']",
-      "last_try_ts": 1798491690,
-      "next_retry_ts": 1798495290,
+      "last_try_ts": 1798495300,
+      "next_retry_ts": 1798502500,
       "quarantined": false
     },
     "DGzvpmKu3vkDTd": {
@@ -18470,7 +18470,302 @@
       "last_try_ts": 1798492790,
       "next_retry_ts": 1798496390,
       "quarantined": false
+    },
+    "DGzwVa1xHCieXh": {
+      "channel_id": "commercial",
+      "attempts": 1,
+      "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/DGzwVa1xHCieXh/manifest.mpd']",
+      "last_try_ts": 1798495296,
+      "next_retry_ts": 1798498896,
+      "quarantined": false
+    },
+    "DjHS1jJ5L5Ryts": {
+      "channel_id": "fishing",
+      "attempts": 1,
+      "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/DjHS1jJ5L5Ryts/manifest.mpd']",
+      "last_try_ts": 1798495296,
+      "next_retry_ts": 1798498896,
+      "quarantined": false
+    },
+    "8g5WyvZ1ZnZmcK": {
+      "channel_id": "special-plus",
+      "attempts": 1,
+      "last_error": "kids extracted but no keys returned (see logs)",
+      "last_try_ts": 1798495296,
+      "next_retry_ts": 1798498896,
+      "quarantined": false
+    },
+    "9FgXzXHqo18qsM": {
+      "channel_id": "abema-special",
+      "attempts": 1,
+      "last_error": "kids extracted but no keys returned (see logs)",
+      "last_try_ts": 1798495297,
+      "next_retry_ts": 1798498897,
+      "quarantined": false
+    },
+    "9xmeirVCE9Yet7": {
+      "channel_id": "shinchan",
+      "attempts": 1,
+      "last_error": "kids extracted but no keys returned (see logs)",
+      "last_try_ts": 1798495297,
+      "next_retry_ts": 1798498897,
+      "quarantined": false
+    },
+    "AkdcjFYeK577cB": {
+      "channel_id": "fighting-sports",
+      "attempts": 1,
+      "last_error": "kids extracted but no keys returned (see logs)",
+      "last_try_ts": 1798495298,
+      "next_retry_ts": 1798498898,
+      "quarantined": false
+    },
+    "AFJf2DSiXZZX6f": {
+      "channel_id": "drama-3",
+      "attempts": 1,
+      "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/AFJf2DSiXZZX6f/manifest.mpd']",
+      "last_try_ts": 1798495301,
+      "next_retry_ts": 1798498901,
+      "quarantined": false
+    },
+    "9QBhFuiEqvw3Ys": {
+      "channel_id": "noah",
+      "attempts": 1,
+      "last_error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/9QBhFuiEqvw3Ys/manifest.mpd']",
+      "last_try_ts": 1798495302,
+      "next_retry_ts": 1798498902,
+      "quarantined": false
     }
   },
-  "_errors": []
+  "_errors": [
+    {
+      "slot_id": "8g5WyvZ1ZnZmcK",
+      "channel_id": "special-plus",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498896,
+      "kids": [
+        "HxQ7qvD6RTSsny2ATKmt1g",
+        "qPVbokkrQ6eFrqD_FeSGHA"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9FgXzXHqo18qsM",
+      "channel_id": "abema-special",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498897,
+      "kids": [
+        "8-xqACOdSCKfG0P6et5kgA"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9QBhFc1tp9bt9M",
+      "channel_id": "mahjong",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 3,
+      "quarantined": false,
+      "next_retry_ts": 1798509698,
+      "kids": [
+        "YQxqgUhgRQGtQxsw3Jcb1A",
+        "PbkXMV5eTD-wxdg5ANCTnA"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9QBhFuiEqvw3Ys",
+      "channel_id": "noah",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/9QBhFuiEqvw3Ys/manifest.mpd']",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498902,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9QBhv7875axyzF",
+      "channel_id": "mahjong",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 5,
+      "quarantined": true,
+      "next_retry_ts": 0,
+      "kids": [
+        "6_0T1IvfSdilHLUyZ0pI1g",
+        "OxPdlhNEQXiwdUhe2HrQ1w"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmehwMZvPzkCF",
+      "channel_id": "fighting-sports",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 2,
+      "quarantined": false,
+      "next_retry_ts": 1798502503,
+      "kids": [
+        "c8e66MBhQ3uM9HinLbLCDQ"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmeirVCE9Yet7",
+      "channel_id": "shinchan",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498897,
+      "kids": [
+        "AA4-bMnxSGCeRb7cbPZj6g",
+        "4D4Q0MOkQBeP75revg4f9w",
+        "zn_cMCVPSn2IUwcKAc5irA",
+        "pNksZfeAQ4qdj71Tj7-SYw"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmejSu5z7WaNK",
+      "channel_id": "special-plus",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 2,
+      "quarantined": false,
+      "next_retry_ts": 1798502500,
+      "kids": [
+        "5uxkzedJRJCrSP6DndT4Hw",
+        "tXzWmeRMRQe84c9tKrxfiA",
+        "YkedrrOtSOqrEjrlo5FrKg"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmejmHhUZops1",
+      "channel_id": "abema-anime",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 3,
+      "quarantined": false,
+      "next_retry_ts": 1798509700,
+      "kids": [
+        "u-K8VpELQqyojHtxZ7bmtg"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmemGYbWDkEGo",
+      "channel_id": "abema-special",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 3,
+      "quarantined": false,
+      "next_retry_ts": 1798509699,
+      "kids": [
+        "rKUEYm9NSiaC7AS6bNEkog"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmemaf8tkCpV5",
+      "channel_id": "rizin",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/9xmemaf8tkCpV5/manifest.mpd']",
+      "attempts": 3,
+      "quarantined": false,
+      "next_retry_ts": 1798509698,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmfQGPuk1Avhu",
+      "channel_id": "abema-anime",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 3,
+      "quarantined": false,
+      "next_retry_ts": 1798509700,
+      "kids": [
+        "9ekSJSD6ScSgMuOccdPcJA"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmfRnBWCLxb6o",
+      "channel_id": "rizin",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/9xmfRnBWCLxb6o/manifest.mpd']",
+      "attempts": 5,
+      "quarantined": true,
+      "next_retry_ts": 0,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "9xmfSPMC82BFZ9",
+      "channel_id": "rizin",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/9xmfSPMC82BFZ9/manifest.mpd']",
+      "attempts": 2,
+      "quarantined": false,
+      "next_retry_ts": 1798502500,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "AFJf2DSiXZZX6f",
+      "channel_id": "drama-3",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/AFJf2DSiXZZX6f/manifest.mpd']",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498901,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "AkdcjFYeK577cB",
+      "channel_id": "fighting-sports",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498898,
+      "kids": [
+        "H7d_bkcdR6GIa6JQKtKAMQ"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "DGzwVa1xHCieXh",
+      "channel_id": "commercial",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/DGzwVa1xHCieXh/manifest.mpd']",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498896,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "DGzxoy4gtQEBm9",
+      "channel_id": "commercial",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://ds-vod-abematv.akamaized.net/slot/DGzxoy4gtQEBm9/manifest.mpd']",
+      "attempts": 5,
+      "quarantined": true,
+      "next_retry_ts": 0,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "DjHS1jJ5L5Ryts",
+      "channel_id": "fishing",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/DjHS1jJ5L5Ryts/manifest.mpd']",
+      "attempts": 1,
+      "quarantined": false,
+      "next_retry_ts": 1798498896,
+      "kids": [],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "DjHS2xFmnR1w4T",
+      "channel_id": "fishing",
+      "error": "no kids; MPD errors: ['slot: 403 Client Error: Forbidden for url: https://vod-abematv.akamaized.net/slot/DjHS2xFmnR1w4T/manifest.mpd']",
+      "attempts": 5,
+      "quarantined": true,
+      "next_retry_ts": 0,
+      "kids": [],
+      "keys_extracted": 0
+    }
+  ]
 }
