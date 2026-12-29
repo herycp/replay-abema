@@ -1,8 +1,8 @@
 {
   "channel_id": "bungosd",
-  "updated_at_utc": "2026-12-29T16:01:08.091122+00:00",
-  "total_slots": 9,
-  "total_keys": 112,
+  "updated_at_utc": "2026-12-29T16:32:03.722850+00:00",
+  "total_slots": 10,
+  "total_keys": 123,
   "slots": {
     "91MzC8bQkSC1AF": {
       "slot_id": "91MzC8bQkSC1AF",
@@ -58,6 +58,55 @@
         {
           "kid": "qNYvRfpeSJeq7NDHE1VWMg",
           "k": "yPmusQEjQkesJLGmJeNQcw"
+        }
+      ]
+    },
+    "9HhvCNB3ND7MNX": {
+      "slot_id": "9HhvCNB3ND7MNX",
+      "keys": [
+        {
+          "kid": "dx0J9syTTmarHiWw2-Dmvw",
+          "k": "wbr10jOwSySoMrdnEDto-w"
+        },
+        {
+          "kid": "bweG9uyRSq2J5nBqRCXwIg",
+          "k": "Tb-kaEusSi6dypC2xN2AQA"
+        },
+        {
+          "kid": "Oy9iD7r9Tw67FcoZ5kHdVA",
+          "k": "HSqN0ihiRBG-eKo35tP_nQ"
+        },
+        {
+          "kid": "w1J07dQiSHqMSEyWdCvbug",
+          "k": "YHHXB4yCQQyCblPNNQ7BoA"
+        },
+        {
+          "kid": "VF1MhYhYQaeBoVbvUtMJLg",
+          "k": "_9tRuJ2bRuecLr2TXUxgRw"
+        },
+        {
+          "kid": "uUrT9Aj5SZO8s-edyEQPBg",
+          "k": "2VqhXgghRLu8T1ChXrj3Yw"
+        },
+        {
+          "kid": "E4Znh2nFSTO6ix-02gvhJg",
+          "k": "bHh28H8-QpyR1OkDxWFlpQ"
+        },
+        {
+          "kid": "RSgyXIk4S_Kuy62RavX2yg",
+          "k": "mlpDrBo2SGm4WD8z61FIzQ"
+        },
+        {
+          "kid": "P2Ycf9imTjq6Xcinb4pjZQ",
+          "k": "pkUQblbfQmKNS9k9gd75fg"
+        },
+        {
+          "kid": "IwyIvuQORY271Bt2_K0tPA",
+          "k": "3f9lBNrvSZ-Dh92rHXtgsQ"
+        },
+        {
+          "kid": "VzkN2jvJSuO6mBhMmnfElw",
+          "k": "lDZkZLMVRomU3VKZw-UEEA"
         }
       ]
     },
