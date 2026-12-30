@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-30T16:31:37.896967+00:00",
+  "updated_at_utc": "2026-12-30T17:01:06.064712+00:00",
   "cutoff_date": "2026-12-31",
   "cutoff_timezone": "Asia/Tokyo",
-  "cursor": 3583,
+  "cursor": 3581,
   "progress": {
     "eligible_slots": 4082,
-    "done_slots": 2233,
-    "not_ended_slots": 544,
+    "done_slots": 2237,
+    "not_ended_slots": 540,
     "quarantined_slots": 1183,
-    "cooldown_slots": 120,
+    "cooldown_slots": 122,
     "remaining_slots": 122,
-    "processed_in_this_run": 2,
+    "processed_in_this_run": 6,
     "partial": false,
-    "last_run_at_utc": "2026-12-30T16:31:37.896967+00:00"
+    "last_run_at_utc": "2026-12-30T17:01:06.064712+00:00"
   },
   "_retry_state": {
     "9HhvG1VU1Ajxwh": {
@@ -21025,18 +21025,18 @@
     },
     "9xmeiqmgWgLPRq": {
       "channel_id": "fighting-sports",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798644690,
-      "next_retry_ts": 1798648290,
+      "last_try_ts": 1798650065,
+      "next_retry_ts": 1798657265,
       "quarantined": false
     },
     "Aabs7ZqEYYZoTM": {
       "channel_id": "mahjong",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "kids extracted but no keys returned (see logs)",
-      "last_try_ts": 1798644695,
-      "next_retry_ts": 1798648295,
+      "last_try_ts": 1798650065,
+      "next_retry_ts": 1798657265,
       "quarantined": false
     },
     "9xmehwfWDryLHd": {
@@ -21120,5 +21120,33 @@
       "quarantined": false
     }
   },
-  "_errors": []
+  "_errors": [
+    {
+      "slot_id": "9xmeiqmgWgLPRq",
+      "channel_id": "fighting-sports",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 2,
+      "quarantined": false,
+      "next_retry_ts": 1798657265,
+      "kids": [
+        "VeZKUcDwT3-2gwV1z3AbKQ"
+      ],
+      "keys_extracted": 0
+    },
+    {
+      "slot_id": "Aabs7ZqEYYZoTM",
+      "channel_id": "mahjong",
+      "error": "kids extracted but no keys returned (see logs)",
+      "attempts": 2,
+      "quarantined": false,
+      "next_retry_ts": 1798657265,
+      "kids": [
+        "34QgJkKXQoqOJ4FXJ4HahQ",
+        "E0_15BFjRgGBtiGNIPoMzg",
+        "_xuOpJ6DTCatPmUYEHePSw",
+        "dRfcv-fnRca0kijoqTp3ng"
+      ],
+      "keys_extracted": 0
+    }
+  ]
 }
