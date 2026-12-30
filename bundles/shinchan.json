@@ -1,8 +1,8 @@
 {
   "channel_id": "shinchan",
-  "updated_at_utc": "2026-12-30T22:02:06.048760+00:00",
-  "total_slots": 63,
-  "total_keys": 163,
+  "updated_at_utc": "2026-12-30T22:17:16.366635+00:00",
+  "total_slots": 64,
+  "total_keys": 167,
   "slots": {
     "8g5Wvbo3CpX1uy": {
       "slot_id": "8g5Wvbo3CpX1uy",
@@ -274,6 +274,27 @@
         {
           "kid": "Cbr6xP1-Qv2Rm-BM1kjm1g",
           "k": "t6IGwi-STAy8LpV6FSfQYg"
+        }
+      ]
+    },
+    "9xmej9bwiLbsdq": {
+      "slot_id": "9xmej9bwiLbsdq",
+      "keys": [
+        {
+          "kid": "pDztlUo-RF6PlAj2gQXclw",
+          "k": "d_I760LoQwSlBrNhSemxvA"
+        },
+        {
+          "kid": "vqogp9fsQBC0Vi5Wsh8yFQ",
+          "k": "IvH2V-oVQUu-2iJAAWceiA"
+        },
+        {
+          "kid": "gpDvCX3rSH-h8Zs1hBYpcQ",
+          "k": "9iWLKjn4QV65DWnFGNBQkQ"
+        },
+        {
+          "kid": "-zfDjiaMS6C8dtAMfbmrkw",
+          "k": "9ahBZ-KiQ_Sckm-ZEuAaJw"
         }
       ]
     },
