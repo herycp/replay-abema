@@ -1,8 +1,8 @@
 {
   "channel_id": "asia-historical",
-  "updated_at_utc": "2026-12-31T08:31:16.371896+00:00",
-  "total_slots": 128,
-  "total_keys": 283,
+  "updated_at_utc": "2026-12-31T09:01:25.867483+00:00",
+  "total_slots": 129,
+  "total_keys": 285,
   "slots": {
     "8fry13MHiNAQQw": {
       "slot_id": "8fry13MHiNAQQw",
@@ -878,6 +878,19 @@
         {
           "kid": "co8BRSuJS4yA0OaQXcbKQQ",
           "k": "gjM-bo7LQIClUfY2qUaWeQ"
+        }
+      ]
+    },
+    "8xEQ3agF4tot7y": {
+      "slot_id": "8xEQ3agF4tot7y",
+      "keys": [
+        {
+          "kid": "K-8wmko-QFK_drv-WDA1pw",
+          "k": "JiJJAKZbQGaPNkTK8hQnNw"
+        },
+        {
+          "kid": "QHyq4t1dQv--ijsWIgkQ7Q",
+          "k": "vFNwyIXfSNO00mID4ONS8A"
         }
       ]
     },
