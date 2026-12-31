@@ -1,8 +1,8 @@
 {
   "channel_id": "doraemon",
-  "updated_at_utc": "2026-12-31T00:31:44.850167+00:00",
-  "total_slots": 13,
-  "total_keys": 35,
+  "updated_at_utc": "2026-12-31T01:01:11.652772+00:00",
+  "total_slots": 14,
+  "total_keys": 38,
   "slots": {
     "8g5WxigX7rqmLs": {
       "slot_id": "8g5WxigX7rqmLs",
@@ -206,6 +206,23 @@
         {
           "kid": "a6rK4k78QRmezmWIG8wfeg",
           "k": "g7Ofcl3JRU2cTK_IKPUUTw"
+        }
+      ]
+    },
+    "AkdcjrqBocfKTu": {
+      "slot_id": "AkdcjrqBocfKTu",
+      "keys": [
+        {
+          "kid": "jBVXTwtHSSuPCrcjTI8zpQ",
+          "k": "uNk06G-CQPKGTofSw3tScg"
+        },
+        {
+          "kid": "NMxakZAVSeKxfL6KTiOsIg",
+          "k": "fUX537w9St62GpvZgRyUWw"
+        },
+        {
+          "kid": "gpe3IrlnQB-xRXPq5gLO6g",
+          "k": "kHcrGDxDSfyQNmQCGv-QrA"
         }
       ]
     }
